@@ -1,5 +1,5 @@
 [project]
-name = "superset-mcp"
+name = "iflow-mcp_superset-mcp"
 version = "0.1.0"
 description = "Model Control Protocol (MCP) server for Apache Superset integration with AI assistants"
 readme = "README.md"
@@ -21,6 +21,9 @@ dependencies = [
     "uvicorn>=0.34.0",
     "python-dotenv>=1.0.0",
 ]
+
+[project.scripts]
+superset-mcp = "main:main"
 
 [project.urls]
 Homepage = "https://github.com/yourusername/superset-mcp"
